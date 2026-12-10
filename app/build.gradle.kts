@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.generated.app.sdmaidgemini"
+        applicationId = "com.generated.app.quicktool"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
