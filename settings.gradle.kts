@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "SD maid gemini"
+rootProject.name = "Quick Tool"
 include(":app")
